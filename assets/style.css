@@ -172,9 +172,9 @@ button, input { font: inherit; color: inherit; }
 footer.band { --c: var(--deep); color: #fff; padding-block: 3rem 2.5rem; }
 footer .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 2rem 4rem; }
 footer li a { display: inline-flex; align-items: center; min-height: 40px; }
-footer address { margin-top: 0.8rem; font-style: normal; font-size: 0.95rem; }
 footer .logo { margin-bottom: 0.8rem; }
-footer small { grid-column: 1 / -1; font-size: 0.9rem; }
+footer small { grid-column: 1 / -1; color: #a9c9c4; font-size: 0.75rem; line-height: 1.5; }
+footer small span { display: inline-block; }
 
 /* Plugin pages */
 .plugin { --c: #ffa53d; color: #33160a; background: var(--c); --btn: #33160a; }
