@@ -112,3 +112,13 @@ if (flow) {
     step.addEventListener("click", () => step.getAttribute("aria-disabled") === "true" || show(index)),
   );
 }
+
+const footer = document.querySelector("footer");
+if (footer) {
+  const under = document.createElement("div");
+  under.className = "under";
+  document.body.append(under);
+  new IntersectionObserver(([entry]) => under.classList.toggle("on", entry.isIntersecting), {
+    rootMargin: "0px 0px -30px",
+  }).observe(footer);
+}
