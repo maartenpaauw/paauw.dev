@@ -177,10 +177,12 @@ button, input { font: inherit; color: inherit; }
 .about .plume { overflow: visible; justify-self: center; width: min(100%, 420px); margin-bottom: calc(-1 * clamp(3.5rem, 8vw, 7rem)); }
 footer.band { --c: var(--deep); color: #fff; padding-block: 3rem calc(2.5rem + env(safe-area-inset-bottom)); }
 /* Safari on iPhone and iPad colors the area below the page with the background of the page, or with a fixed element at the edge.
-   site.js shows this strip while the footer is on screen, so that area gets the color of the footer. */
+   site.js marks the footer while it is on screen. The strip then colors the area behind the address bar. The layer under the
+   page colors the gap you see when you pull the page up past its end. */
 .under { display: none; }
 @supports (-webkit-touch-callout: none) {
-  .under.on { display: block; position: fixed; inset: calc(100% - 4px) 0 -60vh; background: var(--deep); pointer-events: none; }
+  footer.on::after { content: ""; position: fixed; z-index: -1; inset: 40% 0 0; background: var(--deep); pointer-events: none; }
+  footer.on ~ .under { display: block; position: fixed; inset: calc(100% - 4px) 0 -60vh; background: var(--deep); pointer-events: none; }
 }
 footer .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 2rem 4rem; }
 footer li a { display: inline-flex; align-items: center; min-height: 40px; }
