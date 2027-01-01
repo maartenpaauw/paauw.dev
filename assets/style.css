@@ -226,6 +226,12 @@ footer small span { display: inline-block; }
 .lost { min-height: 82svh; align-content: center; display: grid; justify-items: center; gap: 1.2rem; text-align: center; padding-block: 4rem 6rem; }
 .lost svg { width: 200px; }
 
+/* On a large screen the peacock leaves room for the first row of products, so you see that there is more below */
+@media (min-width: 801px) {
+  .hero .intro { padding-top: 1rem; }
+  .fan { width: min(104vw, 1120px, max(26rem, 162svh - 590px)); }
+  .index { padding-top: 2rem; }
+}
 @media (max-width: 800px) {
   .product .wrap, .about .wrap, .plugin .wrap.lead, .facts .wrap { grid-template-columns: minmax(0, 1fr); }
   .product.flip .text { order: 0; }
