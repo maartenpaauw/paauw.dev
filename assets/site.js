@@ -1,3 +1,48 @@
+const week = document.querySelector(".week");
+if (week) {
+  week.addEventListener("click", (event) => {
+    const person = event.target.closest(".who");
+    if (!person) return;
+    const day = person.closest("[data-day]");
+    const toOffice = Boolean(person.closest(".home"));
+    day.querySelector(toOffice ? ".office" : ".home").append(person);
+    const place = toOffice ? week.dataset.office : week.dataset.home;
+    person.setAttribute("aria-label", `${person.textContent}, ${day.dataset.day}: ${place}`);
+    person.classList.remove("moved");
+    void person.offsetWidth;
+    person.classList.add("moved");
+    person.focus({ preventScroll: true });
+  });
+}
+
+const drive = document.querySelector(".drive");
+if (drive) {
+  const language = document.documentElement.lang;
+  const euros = new Intl.NumberFormat(language, { style: "currency", currency: "EUR" });
+  const distance = new Intl.NumberFormat(language, { minimumFractionDigits: 1 });
+  const trips = drive.querySelector(".trips ul");
+  let driven = 835;
+  let claimed = 835;
+  drive.querySelectorAll("[data-km]").forEach((button) =>
+    button.addEventListener("click", () => {
+      const tenths = Number(button.dataset.km);
+      driven += tenths;
+      if (!("private" in button.dataset)) claimed += tenths;
+      const trip = trips.firstElementChild;
+      trip.children[0].textContent = button.dataset.kind;
+      trip.children[1].textContent = `${distance.format(tenths / 10)} km`;
+      trip.classList.remove("moved");
+      trips.append(trip);
+      void trip.offsetWidth;
+      trip.classList.add("moved");
+      drive.querySelector("[data-claim]").textContent = euros.format(claimed / 40);
+      const share = 1 - Math.exp(-driven / 700);
+      drive.style.setProperty("--driven", share * 100);
+      drive.style.setProperty("--turn", `${share * 253.8 - 126.9}deg`);
+    }),
+  );
+}
+
 const login = document.querySelector(".lp");
 if (login) {
   const field = login.querySelector("[data-field]");

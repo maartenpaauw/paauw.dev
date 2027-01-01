@@ -8,7 +8,7 @@ Plain HTML, one stylesheet and one small script. There is no build step and noth
 | `model-states-for-filament.html`, `pennant-for-filament.html` | The pages of the two Filament plugins, which have no site of their own |
 | `404.html` | The page for unknown addresses |
 | `assets/style.css` | The look |
-| `assets/site.js` | The small things you can play with: the email field, the wall and the order that changes state |
+| `assets/site.js` | The drawings you can play with |
 | `assets/og-*.png` | The pictures for shared links |
 | `sitemap.xml`, `robots.txt`, `llms.txt` | For search engines and AI assistants |
 
