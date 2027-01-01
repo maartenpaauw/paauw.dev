@@ -45,6 +45,16 @@
    "founder": {
     "@id": "https://paauw.dev/#maarten"
    },
+   "makesOffer": {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Service",
+     "name": "Custom software development",
+     "provider": {
+      "@id": "https://paauw.dev/#organization"
+     }
+    }
+   },
    "sameAs": [
     "https://github.com/maartenpaauw"
    ]
@@ -121,12 +131,6 @@
    ],
    "@id": "https://paauw.dev/model-states-for-filament.html#app",
    "image": "https://paauw.dev/assets/og-model-states-for-filament.png",
-   "screenshot": [
-    "https://paauw.dev/assets/model-states-table.webp",
-    "https://paauw.dev/assets/model-states-action.webp",
-    "https://paauw.dev/assets/model-states-bulk.webp",
-    "https://paauw.dev/assets/model-states-filter.webp"
-   ],
    "featureList": [
     "State columns, entries and export columns",
     "Select, radio and toggle button components",
@@ -180,10 +184,10 @@
 <section class="band">
 <div class="wrap"><h2>States in every part of your panel</h2>
 <div class="shots">
-<figure><img src="assets/model-states-table.webp" width="1072" height="668" loading="lazy" alt="Orders table in Filament with a colored state for each order"><figcaption><h3>See the state in your tables</h3><p>Every state gets its own label, color and icon. Tabs and groups put records with the same state together.</p></figcaption></figure>
-<figure><img src="assets/model-states-action.webp" width="1072" height="668" loading="lazy" alt="Dialog in Filament that asks for a message before an order is canceled"><figcaption><h3>Ask for details during a transition</h3><p>Add a form to a transition, for example to write a message when an order is canceled.</p></figcaption></figure>
-<figure><img src="assets/model-states-bulk.webp" width="1072" height="668" loading="lazy" alt="Bulk action in Filament that moves selected orders to processing"><figcaption><h3>Change many records at once</h3><p>Select the records and move them all to the next valid state with one bulk action.</p></figcaption></figure>
-<figure><img src="assets/model-states-filter.webp" width="1072" height="668" loading="lazy" alt="Filter in Filament with a list of order states"><figcaption><h3>Filter by state</h3><p>Find the records you need with a select filter or the query builder.</p></figcaption></figure>
+<figure><div role="img" aria-label="Drawing of a table of orders with a colored state for each order"><div class="ui"><p class="uih"><b>Orders</b></p><p class="row"><span>Order 1042</span><em class="processing">Processing</em></p><p class="row"><span>Order 1041</span><em class="delivered">Delivered</em></p><p class="row"><span>Order 1040</span><em class="new">New</em></p><p class="row"><span>Order 1039</span><em class="shipped">Shipped</em></p></div></div><figcaption><h3>See the state in your tables</h3><p>Every state gets its own label, color and icon. Tabs and groups put records with the same state together.</p></figcaption></figure>
+<figure><div role="img" aria-label="Drawing of a dialog that asks for a message before an order is canceled"><div class="ui dim"><p class="uih"><b>Orders</b></p><p class="row"><span>Order 1042</span><em class="processing">Processing</em></p><p class="row"><span>Order 1041</span><em class="delivered">Delivered</em></p><p class="row"><span>Order 1040</span><em class="new">New</em></p><p class="row"><span>Order 1039</span><em class="shipped">Shipped</em></p><div class="dlg"><b>Cancel order 1040</b><span>Message</span><p class="in">Sorry, this one is sold out.</p><span class="ok red">Confirm</span></div></div></div><figcaption><h3>Ask for details during a transition</h3><p>Add a form to a transition, for example to write a message when an order is canceled.</p></figcaption></figure>
+<figure><div role="img" aria-label="Drawing of selected orders with one button that moves them all to processing"><div class="ui"><p class="uih"><b>Orders</b><span class="ok">Move to processing</span></p><p class="row"><u></u><span>Order 1046</span><em class="new">New</em></p><p class="row"><u></u><span>Order 1045</span><em class="new">New</em></p><p class="row"><u></u><span>Order 1044</span><em class="new">New</em></p><p class="row"><u></u><span>Order 1043</span><em class="new">New</em></p></div></div><figcaption><h3>Change many records at once</h3><p>Select the records and move them all to the next valid state with one bulk action.</p></figcaption></figure>
+<figure><div role="img" aria-label="Drawing of a table of orders, filtered on delivered"><div class="ui"><p class="uih"><b>Orders</b><span class="chip">State: Delivered</span></p><p class="row"><span>Order 1041</span><em class="delivered">Delivered</em></p><p class="row"><span>Order 1037</span><em class="delivered">Delivered</em></p><p class="row"><span>Order 1032</span><em class="delivered">Delivered</em></p><p class="row"><span>Order 1030</span><em class="delivered">Delivered</em></p></div></div><figcaption><h3>Filter by state</h3><p>Find the records you need with a select filter or the query builder.</p></figcaption></figure>
 </div></div>
 </section>
 <section class="band buy" id="price">

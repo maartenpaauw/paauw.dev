@@ -46,10 +46,6 @@ button, input { font: inherit; color: inherit; }
 .hero .intro p { max-width: 36rem; font-size: clamp(1.08rem, 1.6vw, 1.25rem); text-wrap: balance; }
 .fan { overflow: visible; width: min(104vw, 1120px, 112svh); max-width: none; margin: 0 0 0 50%; translate: -50%; }
 .feather { transform: rotate(var(--r)); animation: open 1.1s cubic-bezier(0.25, 1.25, 0.4, 1) backwards; }
-.fan a .lift { transition: transform 0.25s cubic-bezier(0.3, 1.6, 0.5, 1); }
-.fan a:hover .lift, .fan a:focus-visible .lift { transform: translateY(-34px); }
-.fan a:focus { outline: none; }
-.fan a:focus-visible .ring { stroke: var(--ink); stroke-width: 10; }
 @keyframes open { from { transform: rotate(0deg) scale(0.7); } }
 
 /* Every band has the lower edge of a row of small feathers */
@@ -92,11 +88,21 @@ button, input { font: inherit; color: inherit; }
 
 /* Localpart */
 .lp { position: relative; display: grid; justify-items: center; }
-.lp .phone { width: min(300px, 68%); aspect-ratio: 660 / 1060; overflow: hidden; border: 10px solid #15233b; border-bottom: 0; border-radius: 48px 48px 0 0; margin-bottom: calc(-1 * clamp(3.5rem, 8vw, 7rem)); background: #fff; }
-.mail { position: absolute; right: 0; bottom: 3%; width: min(330px, 84%); padding: 1.1rem 1.3rem; border-radius: 16px; background: #15233b; color: #fff; rotate: -4deg; }
+.lp .phone { width: min(310px, 84%); padding: 12px 12px clamp(9rem, 15vw, 11rem); border: 10px solid #15233b; border-bottom: 0; border-radius: 48px 48px 0 0; margin-bottom: calc(-1 * clamp(3.5rem, 8vw, 7rem)); background: #fff; }
+.url { padding: 0.45rem; border-radius: 22px; background: #e9edf4; text-align: center; font-weight: 600; font-size: 0.95rem; }
+.form { display: grid; gap: 0.4rem; padding: 1.4rem 0.5rem 0; font-size: 0.95rem; }
+.form .title { font-size: 1.2rem; margin-bottom: 0.5rem; }
+.field { display: flex; align-items: center; height: 46px; padding-inline: 0.8rem; border: 2px solid #c3cbd9; border-radius: 10px; font-weight: 600; }
+.field.on { border-color: #15233b; }
+.field i { width: 2px; height: 22px; background: #15233b; animation: blink 1.1s steps(2) infinite; }
+@keyframes blink { to { opacity: 0; } }
+.suggest { display: grid; justify-items: start; padding: 0.6rem 0.8rem; margin-bottom: 0.5rem; border: 0; border-radius: 12px; background: #15233b; color: #fff; text-align: left; cursor: pointer; }
+.lp mark { background: #ffd84a; color: #15233b; border-radius: 5px; padding: 0.05em 0.3em; font-weight: 700; }
+.mail { position: absolute; right: 0; bottom: 4.6rem; width: min(330px, 84%); padding: 1rem 1.3rem; border-radius: 16px; background: #c8321f; color: #fff; rotate: -4deg; }
 .mail b { display: block; font-size: 1.2rem; }
-.mail span { overflow-wrap: anywhere; }
-.mail mark { background: #ffd84a; color: #15233b; border-radius: 5px; padding: 0.1em 0.3em; font-weight: 700; }
+.sites { position: absolute; bottom: 0; display: flex; justify-content: center; gap: 0.3rem; }
+.sites button { min-height: 44px; padding: 0 0.6rem; border: 2px solid #15233b; border-radius: 22px; background: #ffd84a; font-weight: 600; font-size: 0.9rem; cursor: pointer; }
+.sites [aria-pressed="true"] { background: #15233b; color: #fff; }
 
 /* Hybride.place */
 .week { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(5px, 1vw, 12px); text-align: center; }
@@ -153,6 +159,7 @@ button, input { font: inherit; color: inherit; }
 .about { --c: var(--pink); }
 .about .wrap { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(2rem, 6vw, 6rem); align-items: end; }
 .about .text p { font-size: 1.15rem; }
+.about h3 { padding-top: 1rem; font-size: clamp(1.6rem, 2.6vw, 2.1rem); }
 .about .plume { overflow: visible; justify-self: center; width: min(100%, 420px); margin-bottom: calc(-1 * clamp(3.5rem, 8vw, 7rem)); }
 footer.band { --c: var(--deep); color: #fff; padding-block: 3rem 2.5rem; }
 footer .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 2rem 4rem; }
@@ -168,7 +175,21 @@ footer small { grid-column: 1 / -1; font-size: 0.9rem; }
 .crumbs ol { display: flex; gap: 0.5rem; font-weight: 600; }
 .crumbs li + li::before { content: "/"; margin-right: 0.5rem; }
 .shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(2rem, 4vw, 3.5rem); margin-top: 2.5rem; }
-.shots img { width: 100%; border-radius: 12px; border: 1px solid #06302f2e; }
+.ui { position: relative; overflow: hidden; height: 300px; padding: 1.3rem 1.5rem; border-radius: 22px 22px 22px 4px; background: #ffe3b8; color: #33160a; }
+.red ~ main .ui { background: #ffd5dc; }
+.uih { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 2.4rem; margin-bottom: 0.6rem; font-size: 1.15rem; }
+.row { display: flex; align-items: center; gap: 0.8rem; margin-bottom: 7px; padding: 0.55rem 0.9rem; border-radius: 10px; background: #fff; font-weight: 600; }
+.row span { flex: 1; }
+.row u { width: 18px; height: 18px; border-radius: 5px; background: #33160a; }
+.row em { padding: 0.1rem 0.7rem; border-radius: 12px; font-style: normal; font-size: 0.9rem; }
+.new { background: #cfe0ff; } .processing { background: #ffd84a; } .shipped { background: #d9c8f5; } .delivered { background: #a9e5d2; } .off { background: #e7e2de; }
+.chip, .ok { padding: 0.35rem 0.9rem; border-radius: 16px; background: #fff; font-size: 0.9rem; font-weight: 700; }
+.ok { background: #33160a; color: #fff; } .ok.red { background: #b91f3f; }
+.dim > .row, .dim > .uih { opacity: 0.35; }
+.dlg { position: absolute; inset: 50% auto auto 50%; translate: -50% -50%; width: min(300px, 86%); display: grid; gap: 0.5rem; justify-items: start; padding: 1.2rem; border-radius: 18px; background: #fff; box-shadow: 0 0 0 5px #33160a; font-size: 0.95rem; }
+.dlg b { font-size: 1.1rem; }
+.in { display: flex; align-items: center; gap: 0.6rem; width: 100%; padding: 0.5rem 0.7rem; border: 2px solid #d8cfc8; border-radius: 9px; }
+.in i { width: 16px; height: 16px; border-radius: 50%; }
 .shots figcaption { padding-top: 0.9rem; }
 .shots h3 { padding-bottom: 0.3rem; }
 .buy { --c: var(--pink); }

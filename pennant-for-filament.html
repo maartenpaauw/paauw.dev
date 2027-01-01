@@ -45,6 +45,16 @@
    "founder": {
     "@id": "https://paauw.dev/#maarten"
    },
+   "makesOffer": {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Service",
+     "name": "Custom software development",
+     "provider": {
+      "@id": "https://paauw.dev/#organization"
+     }
+    }
+   },
    "sameAs": [
     "https://github.com/maartenpaauw"
    ]
@@ -121,12 +131,6 @@
    ],
    "@id": "https://paauw.dev/pennant-for-filament.html#app",
    "image": "https://paauw.dev/assets/og-pennant-for-filament.png",
-   "screenshot": [
-    "https://paauw.dev/assets/pennant-overview.webp",
-    "https://paauw.dev/assets/pennant-relation.webp",
-    "https://paauw.dev/assets/pennant-rich.webp",
-    "https://paauw.dev/assets/pennant-filter.webp"
-   ],
    "featureList": [
     "Feature flags for users and any other model",
     "Activate and deactivate with one click",
@@ -180,10 +184,10 @@
 <section class="band">
 <div class="wrap"><h2>All your feature flags in one place</h2>
 <div class="shots">
-<figure><img src="assets/pennant-overview.webp" width="1072" height="670" loading="lazy" alt="Feature flags in Filament with their status and an activate button"><figcaption><h3>See what is switched on</h3><p>A list of all feature flags with their status and value, for the user who is logged in or another default scope.</p></figcaption></figure>
-<figure><img src="assets/pennant-relation.webp" width="1072" height="670" loading="lazy" alt="Feature flags on the edit page of a company in Filament"><figcaption><h3>Manage flags per customer</h3><p>Add the flags to the page of a user, a company or any other model.</p></figcaption></figure>
-<figure><img src="assets/pennant-rich.webp" width="1072" height="670" loading="lazy" alt="Dialog in Filament to choose the value of a rich feature flag"><figcaption><h3>Pick a value</h3><p>A rich feature flag has more than on and off. Choose the value when you activate it.</p></figcaption></figure>
-<figure><img src="assets/pennant-filter.webp" width="1072" height="670" loading="lazy" alt="Feature flags in Filament, filtered on active flags"><figcaption><h3>Find a flag quickly</h3><p>Filter on active or inactive flags, or show rich flags only.</p></figcaption></figure>
+<figure><div role="img" aria-label="Drawing of a list of feature flags that are on or off"><div class="ui"><p class="uih"><b>Features</b></p><p class="row"><span>New API</span><em class="delivered">On</em></p><p class="row"><span>Site redesign</span><em class="off">Off</em></p><p class="row"><span>Teams</span><em class="delivered">On</em></p><p class="row"><span>Dark mode</span><em class="off">Off</em></p></div></div><figcaption><h3>See what is switched on</h3><p>A list of all feature flags with their status and value, for the user who is logged in or another default scope.</p></figcaption></figure>
+<figure><div role="img" aria-label="Drawing of the feature flags of one company"><div class="ui"><p class="uih"><b>Spatie</b><span class="chip">Company</span></p><p class="row"><span>New API</span><em class="delivered">On</em></p><p class="row"><span>Site redesign</span><em class="off">Off</em></p><p class="row"><span>Teams</span><em class="delivered">On</em></p><p class="row"><span>Dark mode</span><em class="off">Off</em></p></div></div><figcaption><h3>Manage flags per customer</h3><p>Add the flags to the page of a user, a company or any other model.</p></figcaption></figure>
+<figure><div role="img" aria-label="Drawing of a dialog to choose the value of a rich feature flag"><div class="ui dim"><p class="uih"><b>Features</b></p><p class="row"><span>New API</span><em class="delivered">On</em></p><p class="row"><span>Site redesign</span><em class="off">Off</em></p><p class="row"><span>Teams</span><em class="delivered">On</em></p><p class="row"><span>Dark mode</span><em class="off">Off</em></p><div class="dlg"><b>Activate purchase button</b><span>Value</span><p class="in"><i style="background:#0f52ba"></i>Blue sapphire</p><p class="in"><i style="background:#fb4d46"></i>Tart orange</p><span class="ok">Confirm</span></div></div></div><figcaption><h3>Pick a value</h3><p>A rich feature flag has more than on and off. Choose the value when you activate it.</p></figcaption></figure>
+<figure><div role="img" aria-label="Drawing of a list of feature flags, filtered on active"><div class="ui"><p class="uih"><b>Features</b><span class="chip">Status: active</span></p><p class="row"><span>New API</span><em class="delivered">On</em></p><p class="row"><span>Teams</span><em class="delivered">On</em></p><p class="row"><span>User management</span><em class="delivered">On</em></p><p class="row"><span>Purchase button</span><em class="delivered">On</em></p></div></div><figcaption><h3>Find a flag quickly</h3><p>Filter on active or inactive flags, or show rich flags only.</p></figcaption></figure>
 </div></div>
 </section>
 <section class="band buy" id="price">

@@ -1,6 +1,6 @@
 # Paauw.dev
 
-> Paauw.dev makes apps for iPhone, Mac and Slack, and plugins for Filament. See what Localpart, Distancebook, Wallscore and the others do and cost.
+> Paauw.dev makes apps for iPhone, Mac and Slack, and plugins for Filament. See what each product does and costs, or ask for custom software.
 
 ## Products
 

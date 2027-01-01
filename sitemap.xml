@@ -7,7 +7,6 @@
 <xhtml:link rel="alternate" hreflang="nl" href="https://paauw.dev/nl/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://paauw.dev/"/>
 <image:image><image:loc>https://paauw.dev/assets/og-en.png</image:loc></image:image>
-<image:image><image:loc>https://paauw.dev/assets/localpart-iphone.webp</image:loc></image:image>
 </url>
 <url>
 <loc>https://paauw.dev/nl/</loc>
@@ -16,22 +15,15 @@
 <xhtml:link rel="alternate" hreflang="nl" href="https://paauw.dev/nl/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://paauw.dev/"/>
 <image:image><image:loc>https://paauw.dev/assets/og-nl.png</image:loc></image:image>
-<image:image><image:loc>https://paauw.dev/assets/localpart-iphone.webp</image:loc></image:image>
 </url>
 <url>
 <loc>https://paauw.dev/model-states-for-filament.html</loc>
 <lastmod>2027-01-01</lastmod>
-<image:image><image:loc>https://paauw.dev/assets/model-states-table.webp</image:loc></image:image>
-<image:image><image:loc>https://paauw.dev/assets/model-states-action.webp</image:loc></image:image>
-<image:image><image:loc>https://paauw.dev/assets/model-states-bulk.webp</image:loc></image:image>
-<image:image><image:loc>https://paauw.dev/assets/model-states-filter.webp</image:loc></image:image>
+<image:image><image:loc>https://paauw.dev/assets/og-model-states-for-filament.png</image:loc></image:image>
 </url>
 <url>
 <loc>https://paauw.dev/pennant-for-filament.html</loc>
 <lastmod>2027-01-01</lastmod>
-<image:image><image:loc>https://paauw.dev/assets/pennant-overview.webp</image:loc></image:image>
-<image:image><image:loc>https://paauw.dev/assets/pennant-relation.webp</image:loc></image:image>
-<image:image><image:loc>https://paauw.dev/assets/pennant-rich.webp</image:loc></image:image>
-<image:image><image:loc>https://paauw.dev/assets/pennant-filter.webp</image:loc></image:image>
+<image:image><image:loc>https://paauw.dev/assets/og-pennant-for-filament.png</image:loc></image:image>
 </url>
 </urlset>

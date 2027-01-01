@@ -1,3 +1,20 @@
+const login = document.querySelector(".lp");
+if (login) {
+  const field = login.querySelector("[data-field]");
+  const sites = [...login.querySelectorAll(".sites button")];
+  let site = sites[0].textContent;
+  login.querySelector(".suggest").addEventListener("click", () => (field.textContent = `${site}@you.com`));
+  sites.forEach((button) =>
+    button.addEventListener("click", () => {
+      site = button.textContent;
+      field.textContent = "";
+      login.querySelector("[data-url]").textContent = `${site}.com`;
+      login.querySelectorAll("[data-site]").forEach((mark) => (mark.textContent = site));
+      sites.forEach((other) => other.setAttribute("aria-pressed", String(other === button)));
+    }),
+  );
+}
+
 const wall = document.querySelector(".tiles");
 if (wall) {
   const tiles = [...wall.children];
