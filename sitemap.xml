@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url>
+<loc>https://paauw.dev/</loc>
+<lastmod>2027-01-01</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://paauw.dev/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://paauw.dev/nl/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://paauw.dev/"/>
+<image:image><image:loc>https://paauw.dev/assets/og-en.png</image:loc></image:image>
+</url>
+<url>
+<loc>https://paauw.dev/nl/</loc>
+<lastmod>2027-01-01</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://paauw.dev/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://paauw.dev/nl/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://paauw.dev/"/>
+<image:image><image:loc>https://paauw.dev/assets/og-nl.png</image:loc></image:image>
+</url>
+<url>
+<loc>https://paauw.dev/model-states-for-filament.html</loc>
+<lastmod>2027-01-01</lastmod>
+<image:image><image:loc>https://paauw.dev/assets/og-model-states-for-filament.png</image:loc></image:image>
+</url>
+<url>
+<loc>https://paauw.dev/pennant-for-filament.html</loc>
+<lastmod>2027-01-01</lastmod>
+<image:image><image:loc>https://paauw.dev/assets/og-pennant-for-filament.png</image:loc></image:image>
+</url>
+</urlset>

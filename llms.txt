@@ -1,0 +1,16 @@
+# Paauw.dev
+
+> Paauw.dev makes apps for iPhone, Mac and Slack, and plugins for Filament. See what each product does and costs, or ask for custom software.
+
+## Products
+
+- [Localpart](https://localpart.email/): Safari extension for iPhone, iPad and Mac. Localpart gives every website its own email address and fills it in for you in Safari. When spam arrives, the address tells you which company leaked it. Price: €4.99, once.
+- [Hybride.place](https://hybride.place/): App for Slack. Everyone picks home or office for the week, without leaving Slack. A weekly reminder makes sure the plan gets filled in. Price: From €0.50 per employee a month.
+- [Distancebook](https://distancebook.paauw.dev/en/): App for iPhone. Distancebook records your drives by itself and has your Dutch mileage allowance ready at the end of the month. It also keeps the log for a company car. Price: Free, reports from €2.49 a month. Coming to the App Store.
+- [Wallscore](https://wallscore.paauw.dev/): App for iPhone and iPad. Wallscore keeps the score of the board game Azul. Tap where your tile lands, and everybody at the table sees the new score. Price: Free on one device, €3.99 once for more. Coming to the App Store.
+- [Model States for Filament](https://paauw.dev/model-states-for-filament.html): Plugin for Filament. List, filter and group records by state, and let your team make only the transitions that are allowed. Built on Spatie Laravel Model States. Price: From €29 a year.
+- [Pennant for Filament](https://paauw.dev/pennant-for-filament.html): Plugin for Filament. Manage your Laravel Pennant feature flags for users, teams or any other model. No database queries needed. Price: From €29 a year.
+
+## Contact
+
+- maarten@paauw.dev

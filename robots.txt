@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://paauw.dev/sitemap.xml

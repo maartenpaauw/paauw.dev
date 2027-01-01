@@ -1,244 +1,369 @@
 <!DOCTYPE html>
-<html lang="en" color-mode="user">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Paauw.dev — Professional Filament plugins and Slack applications for modern development teams. Featuring Model States for Filament and Hybride.place office management.">
-  <meta name="keywords" content="Filament, Laravel, Slack Apps, Model States, PHP Development, Office Management, Hybrid Work">
-  <meta name="author" content="Maarten Paauw">
-  <meta property="og:title" content="Paauw.dev — Professional Development Solutions">
-  <meta property="og:description" content="Professional Filament plugins and Slack applications for modern development teams">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://paauw.dev">
-  <title>Paauw.dev — Professional Development Solutions</title>
-  <link rel="stylesheet" href="https://unpkg.com/mvp.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paauw.dev: apps for iPhone, Mac and Slack, and Filament plugins</title>
+<meta name="description" content="Paauw.dev makes apps for iPhone, Mac and Slack, and plugins for Filament. See what each product does and costs, or ask for custom software.">
+<link rel="canonical" href="https://paauw.dev/">
+<link rel="alternate" hreflang="en" href="https://paauw.dev/">
+<link rel="alternate" hreflang="nl" href="https://paauw.dev/nl/">
+<link rel="alternate" hreflang="x-default" href="https://paauw.dev/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="Maarten Paauw">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Paauw.dev">
+<meta property="og:title" content="Paauw.dev: apps for iPhone, Mac and Slack, and Filament plugins">
+<meta property="og:description" content="Paauw.dev makes apps for iPhone, Mac and Slack, and plugins for Filament. See what each product does and costs, or ask for custom software.">
+<meta property="og:url" content="https://paauw.dev/">
+<meta property="og:image" content="https://paauw.dev/assets/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Software worth showing off">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffc4d3">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/caprasimo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://paauw.dev/#organization",
+   "name": "Paauw.dev",
+   "url": "https://paauw.dev/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://paauw.dev/assets/icon-512.png",
+    "width": 512,
+    "height": 512
+   },
+   "email": "maarten@paauw.dev",
+   "founder": {
+    "@id": "https://paauw.dev/#maarten"
+   },
+   "makesOffer": {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Service",
+     "name": "Custom software development",
+     "provider": {
+      "@id": "https://paauw.dev/#organization"
+     }
+    }
+   },
+   "sameAs": [
+    "https://github.com/maartenpaauw"
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://paauw.dev/#maarten",
+   "name": "Maarten Paauw",
+   "url": "https://paauw.dev/",
+   "jobTitle": "Software developer",
+   "sameAs": [
+    "https://github.com/maartenpaauw"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://paauw.dev/#website",
+   "url": "https://paauw.dev/",
+   "name": "Paauw.dev",
+   "alternateName": "Paauw",
+   "inLanguage": [
+    "en",
+    "nl"
+   ],
+   "publisher": {
+    "@id": "https://paauw.dev/#organization"
+   }
+  },
+  {
+   "@type": "CollectionPage",
+   "@id": "https://paauw.dev/",
+   "url": "https://paauw.dev/",
+   "name": "Paauw.dev: apps for iPhone, Mac and Slack, and Filament plugins",
+   "description": "Paauw.dev makes apps for iPhone, Mac and Slack, and plugins for Filament. See what each product does and costs, or ask for custom software.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://paauw.dev/#website"
+   },
+   "about": {
+    "@id": "https://paauw.dev/#organization"
+   },
+   "dateModified": "2027-01-01",
+   "primaryImageOfPage": "https://paauw.dev/assets/og-en.png",
+   "mainEntity": {
+    "@type": "ItemList",
+    "numberOfItems": 6,
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+       "@type": "SoftwareApplication",
+       "name": "Localpart",
+       "url": "https://localpart.email/",
+       "description": "Localpart gives every website its own email address and fills it in for you in Safari. When spam arrives, the address tells you which company leaked it.",
+       "applicationCategory": "UtilitiesApplication",
+       "operatingSystem": "iOS, iPadOS, macOS",
+       "publisher": {
+        "@id": "https://paauw.dev/#organization"
+       },
+       "offers": {
+        "@type": "Offer",
+        "price": "4.99",
+        "priceCurrency": "EUR"
+       }
+      }
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+       "@type": "SoftwareApplication",
+       "name": "Hybride.place",
+       "url": "https://hybride.place/",
+       "description": "Everyone picks home or office for the week, without leaving Slack. A weekly reminder makes sure the plan gets filled in.",
+       "applicationCategory": "BusinessApplication",
+       "operatingSystem": "Slack",
+       "publisher": {
+        "@id": "https://paauw.dev/#organization"
+       },
+       "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "0.50",
+        "highPrice": "2.00",
+        "priceCurrency": "EUR",
+        "offerCount": 2
+       }
+      }
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+       "@type": "SoftwareApplication",
+       "name": "Distancebook",
+       "url": "https://distancebook.paauw.dev/en/",
+       "description": "Distancebook records your drives by itself and has your Dutch mileage allowance ready at the end of the month. It also keeps the log for a company car.",
+       "applicationCategory": "FinanceApplication",
+       "operatingSystem": "iOS",
+       "publisher": {
+        "@id": "https://paauw.dev/#organization"
+       }
+      }
+     },
+     {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+       "@type": "SoftwareApplication",
+       "name": "Wallscore",
+       "url": "https://wallscore.paauw.dev/",
+       "description": "Wallscore keeps the score of the board game Azul. Tap where your tile lands, and everybody at the table sees the new score.",
+       "applicationCategory": "GameApplication",
+       "operatingSystem": "iOS, iPadOS",
+       "publisher": {
+        "@id": "https://paauw.dev/#organization"
+       }
+      }
+     },
+     {
+      "@type": "ListItem",
+      "position": 5,
+      "item": {
+       "@type": "SoftwareApplication",
+       "name": "Model States for Filament",
+       "url": "https://paauw.dev/model-states-for-filament.html",
+       "description": "List, filter and group records by state, and let your team make only the transitions that are allowed. Built on Spatie Laravel Model States.",
+       "applicationCategory": "DeveloperApplication",
+       "operatingSystem": "Web",
+       "publisher": {
+        "@id": "https://paauw.dev/#organization"
+       },
+       "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "29",
+        "highPrice": "59",
+        "priceCurrency": "EUR",
+        "offerCount": 2
+       }
+      }
+     },
+     {
+      "@type": "ListItem",
+      "position": 6,
+      "item": {
+       "@type": "SoftwareApplication",
+       "name": "Pennant for Filament",
+       "url": "https://paauw.dev/pennant-for-filament.html",
+       "description": "Manage your Laravel Pennant feature flags for users, teams or any other model. No database queries needed.",
+       "applicationCategory": "DeveloperApplication",
+       "operatingSystem": "Web",
+       "publisher": {
+        "@id": "https://paauw.dev/#organization"
+       },
+       "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "29",
+        "highPrice": "59",
+        "priceCurrency": "EUR",
+        "offerCount": 2
+       }
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
+</script>
 </head>
-<body style="text-align: center;">
-<header>
-  <nav>
-    <h1>Paauw.dev</h1>
-    <ul>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </nav>
-  <h1>Professional Development Solutions</h1>
-  <p>Crafting innovative <strong>Filament plugins</strong> and <strong>Slack applications</strong> that empower modern development teams and streamline workflows.</p>
-  <p><a href="mailto:maarten@paauw.dev"><b>Get in touch ↗</b></a></p>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="wrap top">
+<a class="logo" href="./" aria-label="Paauw.dev, home"><svg viewBox="0 -2 100 104" aria-hidden="true"><path d="M50 0C82 18 94 40 94 58a44 42 0 0 1-88 0C6 40 18 18 50 0Z" fill="#0c8377"/><ellipse cx="50" cy="59" rx="31" ry="30" fill="#f6b73c"/><ellipse cx="50" cy="62" rx="21" ry="21" fill="#2340c8"/><path d="M50 52c6-8 15-3 12 6-2 7-8 11-12 14-4-3-10-7-12-14-3-9 6-14 12-6Z" fill="#06302f"/></svg>Paauw.dev</a>
+<nav aria-label="Main"><ul><li><a href="#projects">Products</a></li><li><a href="#contact">Contact</a></li><li><a href="nl/" hreflang="nl" lang="nl" aria-label="Nederlands">NL</a></li></ul></nav>
 </header>
+<main id="main">
+<section class="hero">
+<div class="wrap intro"><h1>Software worth showing off</h1><p>Apps for iPhone, iPad and Mac, an app for Slack, and plugins for Filament. And custom software, made for you.</p></div>
+<svg class="fan" viewBox="0 0 1200 740" role="img" aria-label="A peacock that spreads its tail"><defs>
+<g id="vane"><path d="M0-90C26-250 112-360 112-474A112 114 0 0 0-112-474C-112-360-26-250 0-90Z" fill="var(--a)"/><path d="M0-90C26-250 112-360 112-474A112 114 0 0 0 0-588Z" fill="var(--b)"/><path d="M0 -170C-6 -196 -12 -222 -16 -256M0 -170C6 -196 12 -222 16 -256M0 -205C-12 -231 -24 -257 -28 -291M0 -205C12 -231 24 -257 28 -291M0 -240C-19 -266 -38 -292 -42 -326M0 -240C19 -266 38 -292 42 -326M0 -275C-26 -301 -53 -327 -57 -361M0 -275C26 -301 53 -327 57 -361M0 -310C-34 -336 -67 -362 -71 -396M0 -310C34 -336 67 -362 71 -396M0 -345C-40 -371 -80 -397 -84 -431M0 -345C40 -371 80 -397 84 -431" fill="none" stroke="var(--l)" stroke-width="5" stroke-linecap="round"/><path d="M0 0V-392" stroke="var(--l)" stroke-width="7"/></g>
+<g id="back"><use href="#vane"/><ellipse cy="-478" rx="74" ry="76" fill="#f6b73c"/><ellipse cy="-470" rx="52" ry="54" fill="#2340c8"/><path d="M0-490c14-20 38-8 32 14-5 18-20 28-32 37-12-9-27-19-32-37-6-22 18-34 32-14Z" fill="#06302f"/></g>
+<g id="front"><use href="#vane"/><circle cy="-476" r="92" fill="#f6b73c"/><circle cy="-472" r="74" fill="#06403f"/><circle cy="-466" r="57" fill="#2340c8"/><path d="M0-487c14-20 38-8 32 14-5 18-20 28-32 37-12-9-27-19-32-37-6-22 18-34 32-14Z" fill="#ffc4d3"/></g></defs><g transform="translate(600 726)"><g class="feather" style="--r:-88deg;--a:#06504d;--b:#06403f;--l:#0c8377"><g transform="scale(1.13)"><use href="#back"/></g></g><g class="feather" style="--r:-64deg;--a:#06504d;--b:#06403f;--l:#0c8377"><g transform="scale(1.13)"><use href="#back"/></g></g><g class="feather" style="--r:-32deg;--a:#06504d;--b:#06403f;--l:#0c8377"><g transform="scale(1.13)"><use href="#back"/></g></g><g class="feather" style="--r:0deg;--a:#06504d;--b:#06403f;--l:#0c8377"><g transform="scale(1.13)"><use href="#back"/></g></g><g class="feather" style="--r:32deg;--a:#06504d;--b:#06403f;--l:#0c8377"><g transform="scale(1.13)"><use href="#back"/></g></g><g class="feather" style="--r:64deg;--a:#06504d;--b:#06403f;--l:#0c8377"><g transform="scale(1.13)"><use href="#back"/></g></g><g class="feather" style="--r:88deg;--a:#06504d;--b:#06403f;--l:#0c8377"><g transform="scale(1.13)"><use href="#back"/></g></g><g class="feather" style="--r:-80deg;--a:#3cbf9f;--b:#1ba58a;--l:#0c8377"><use href="#front"/></g><g class="feather" style="--r:-48deg;--a:#3cbf9f;--b:#1ba58a;--l:#0c8377"><use href="#front"/></g><g class="feather" style="--r:-16deg;--a:#3cbf9f;--b:#1ba58a;--l:#0c8377"><use href="#front"/></g><g class="feather" style="--r:16deg;--a:#3cbf9f;--b:#1ba58a;--l:#0c8377"><use href="#front"/></g><g class="feather" style="--r:48deg;--a:#3cbf9f;--b:#1ba58a;--l:#0c8377"><use href="#front"/></g><g class="feather" style="--r:80deg;--a:#3cbf9f;--b:#1ba58a;--l:#0c8377"><use href="#front"/></g></g><g aria-hidden="true"><g stroke="#2340c8" stroke-width="5" stroke-linecap="round"><path d="M594 376L556 318M597 373L578 304M601 372V298M605 373L624 304M608 376L646 318"/></g><g fill="#f6b73c"><circle cx="556" cy="316" r="9"/><circle cx="578" cy="302" r="9"/><circle cx="601" cy="296" r="9"/><circle cx="624" cy="302" r="9"/><circle cx="646" cy="316" r="9"/></g>
+<path d="M634 400L684 416Q660 428 632 426Z" fill="#f6b73c"/><path d="M632 414L684 416Q660 428 632 426Z" fill="#d98f1c"/>
+<path id="bird" d="M601 368C630 368 646 388 644 412C642 440 634 462 638 500C644 556 716 600 716 690C716 712 712 740 712 740H490C484 690 496 640 530 596C558 560 566 520 562 470C560 440 554 420 560 400C566 380 580 368 601 368Z" fill="#2340c8"/>
+<path d="M601 368C630 368 646 388 644 412C642 440 634 462 638 500C644 556 716 600 716 690L712 740H640C664 640 600 580 602 490C603 440 622 420 601 368Z" fill="#182c96"/>
+<path d="M590 400Q612 374 634 400Q612 390 590 400ZM594 424Q612 416 630 424Q614 436 594 424Z" fill="#fff"/><circle cx="613" cy="411" r="8" fill="#06302f"/><circle cx="616" cy="408" r="2.6" fill="#fff"/>
+<g fill="none" stroke="#3cbf9f" stroke-width="6" stroke-linecap="round"><path d="M540 640q14 16 28 0M568 640q14 16 28 0M596 640q14 16 28 0M624 640q14 16 28 0M526 672q14 16 28 0M554 672q14 16 28 0M582 672q14 16 28 0M610 672q14 16 28 0M638 672q14 16 28 0M554 608q14 16 28 0M582 608q14 16 28 0M610 608q14 16 28 0M568 576q14 16 28 0M596 576q14 16 28 0"/></g></g></svg>
+</section>
 
-<main>
-  <hr>
+<section class="band index" id="projects" aria-label="All products and prices">
+<div class="wrap"><ul>
+<li><a href="#localpart"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="50" fill="#15233b"/><rect x="14" y="41" width="26" height="18" rx="9" fill="#ffd84a"/><g fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"><circle cx="63" cy="50" r="9"/><path d="M72 41v13a5.5 5.5 0 0 0 11 0v-4a20 20 0 1 0-8 16"/></g></svg><span><b>Localpart</b>€4.99, once</span></a></li>
+<li><a href="#hybride-place"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="50" fill="#4a154b"/><path d="M52 24h24v50H52z" fill="#36c5f0"/><path d="M57 31h5v6h-5zm9 0h5v6h-5zm0 11h5v6h-5zm0 11h5v6h-5z" fill="#4a154b"/><path d="M20 54l19-16 19 16v20H20z" fill="#ecb22e"/><path d="M34 60h10v14H34z" fill="#4a154b"/></svg><span><b>Hybride.place</b>From €0.50 per employee a month</span></a></li>
+<li><a href="#distancebook"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="50" fill="#e6ecfb"/><g fill="none" stroke-width="9" stroke-linecap="round"><path d="M29 71a30 30 0 1 1 42 0" stroke="#b9c5de"/><path d="M29 71a30 30 0 0 1 42-43" stroke="#1f4fd8"/></g><path d="M46 47l22-16-15 23z" fill="#171b24"/><circle cx="50" cy="51" r="7" fill="#171b24"/></svg><span><b>Distancebook</b>Free, reports from €2.49 a month</span></a></li>
+<li><a href="#wallscore"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="50" fill="#eef1f5"/><rect x="23" y="23" width="25" height="25" rx="5" fill="#2a5596"/><rect x="52" y="23" width="25" height="25" rx="5" fill="#e9a63a"/><rect x="23" y="52" width="25" height="25" rx="5" fill="#2c8c97"/><rect x="52" y="52" width="25" height="25" rx="5" fill="#cb2f2b"/></svg><span><b>Wallscore</b>Free on one device, €3.99 once for more</span></a></li>
+<li><a href="#model-states-for-filament"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="50" fill="#ffa53d"/><path d="M24 50h52" stroke="#33160a" stroke-width="6"/><circle cx="25" cy="50" r="9" fill="#33160a"/><circle cx="50" cy="50" r="13" fill="#fff" stroke="#33160a" stroke-width="6"/><circle cx="76" cy="50" r="8" fill="#ffa53d" stroke="#33160a" stroke-width="5"/></svg><span><b>Model States for Filament</b>From €29 a year</span></a></li>
+<li><a href="#pennant-for-filament"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="50" fill="#b91f3f"/><path d="M34 20v60" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M37 24l38 16-38 16z" fill="#ffd84a"/></svg><span><b>Pennant for Filament</b>From €29 a year</span></a></li>
+</ul></div>
+</section>
 
-  <section id="projects">
-    <header>
-      <h2>Featured Projects</h2>
-      <p>Discover our collection of professional-grade tools designed to enhance productivity and simplify complex workflows.</p>
-    </header>
-    <aside>
-      <h3>Model States for Filament</h3>
-      <p>Seamless state management integration for your Laravel applications with visual transitions and bulk operations.</p>
-      <p>
-        <a href="#model-states-for-filament"><em>Learn More ↗</em></a>
-      </p>
-    </aside>
-    <aside>
-      <h3>Pennant for Filament</h3>
-      <p>Seamlessly integrate Laravel Pennant feature flags into your Filament admin panels with visual management.</p>
-      <p>
-        <a href="#pennant-for-filament"><em>Learn More ↗</em></a>
-      </p>
-    </aside>
-    <aside>
-      <h3>Hybride.place</h3>
-      <p>Intelligent Slack app for hybrid teams to coordinate office visits and boost collaboration effortlessly.</p>
-      <p>
-        <a href="#hybride-place"><em>Learn More ↗</em></a>
-      </p>
-    </aside>
-  </section>
+<section class="band product" id="localpart" aria-labelledby="localpart-title">
+<div class="wrap">
+<div class="text">
+<p class="kind">Safari extension for iPhone, iPad and Mac</p>
+<h2 id="localpart-title">Localpart</h2>
+<p class="claim">Find out who sold your email address.</p>
+<p>Localpart gives every website its own email address and fills it in for you in Safari. When spam arrives, the address tells you which company leaked it.</p>
+<dl class="price"><div><dt>once, for iPhone, iPad and Mac</dt><dd>€4.99</dd></div></dl>
+<div class="go"><a class="btn" href="https://localpart.email/">Go to Localpart</a><a class="more" href="https://localpart.email/email-alias-strategies.html">How the addresses work</a></div>
 
-  <hr>
+</div>
+<div class="lp"><div class="phone"><p class="url" data-url>shoeshop.com</p><div class="form"><b class="title">Create your account</b><span>Email</span><p class="field on"><span data-field></span><i></i></p><button type="button" class="suggest" aria-label="Tap the address to fill it in"><b><mark data-site>shoeshop</mark>@you.com</b><span>On your own domain</span></button><span>Password</span><p class="field"></p></div></div><p class="mail"><b>You won a cruise!!!</b><span>To: <mark data-site>shoeshop</mark>@you.com</span></p><div class="sites" role="group" aria-label="Try another site"><button type="button" aria-pressed="true">shoeshop</button><button type="button" aria-pressed="false">bookstore</button><button type="button" aria-pressed="false">citygym</button></div></div>
+</div>
+</section>
 
-  <section id="model-states-for-filament">
-    <header>
-      <h2>Model States for Filament</h2>
-      <p><strong>Seamless state management integration</strong></p>
-    </header>
-    <article>
-      <p>A comprehensive plugin that seamlessly integrates model states and transitions into the Filament UI. Built with full support for <strong>Spatie Laravel Model States</strong>, this tool transforms complex state management into an intuitive, visual experience.</p>
-      <h3>Key Features</h3>
-      <table>
-        <thead>
-        <tr>
-          <th>Feature</th>
-          <th>Available</th>
-        </tr>
-        </thead>
-        <tbody>
-        <tr>
-          <td>Visual State Management</td>
-          <td>✅</td>
-        </tr>
-        <tr>
-          <td>Advanced Form Integration</td>
-          <td>✅</td>
-        </tr>
-        <tr>
-          <td>Comprehensive Components</td>
-          <td>✅</td>
-        </tr>
-        <tr>
-          <td>Bulk Operations</td>
-          <td>✅</td>
-        </tr>
-        <tr>
-          <td>Flexible Filtering</td>
-          <td>✅</td>
-        </tr>
-        </tbody>
-      </table>
-      <blockquote>
-        <p>"Transform your e-commerce platform management - transition orders from <em>processing</em> to <em>shipped</em> to <em>delivered</em> with just a few clicks, all within Filament's intuitive interface."</p>
-      </blockquote>
-      <p><strong>Perfect for:</strong> E-commerce platforms, order management systems, workflow automation, and any application requiring sophisticated state management.</p>
-      <p>
-        <a href="https://filamentphp.com/plugins/maartenpaauw-model-states" target="_blank">
-          <em>View Plugin ↗</em>
-        </a>
-      </p>
-    </article>
-  </section>
+<section class="band product flip" id="hybride-place" aria-labelledby="hybride-place-title">
+<div class="wrap">
+<div class="text">
+<p class="kind">App for Slack</p>
+<h2 id="hybride-place-title">Hybride.place</h2>
+<p class="claim">See who is at the office, and who works from home.</p>
+<p>Everyone picks home or office for the week, without leaving Slack. A weekly reminder makes sure the plan gets filled in.</p>
+<dl class="price"><div><dt>Basic, per active employee a month</dt><dd>€0.50</dd></div><div><dt>Advanced, with multiple offices</dt><dd>€2.00</dd></div></dl>
+<div class="go"><a class="btn" href="https://hybride.place/">Go to Hybride.place</a></div>
+<p class="status">Free for the first 14 days</p>
+</div>
+<div><div class="week" role="group" aria-label="Example of a week: who works at the office and who works from home" data-office="Office" data-home="Home"><div data-day="Mon"><div class="place"><div class="office"><button type="button" class="who" aria-label="Noor, Mon: Office">Noor</button><button type="button" class="who" aria-label="Sam, Mon: Office">Sam</button></div></div><div class="home"><button type="button" class="who" aria-label="Lou, Mon: Home">Lou</button></div><b>Mon</b></div><div data-day="Tue"><div class="place"><div class="office"><button type="button" class="who" aria-label="Noor, Tue: Office">Noor</button><button type="button" class="who" aria-label="Sam, Tue: Office">Sam</button><button type="button" class="who" aria-label="Lou, Tue: Office">Lou</button></div></div><div class="home"></div><b>Tue</b></div><div data-day="Wed"><div class="place"><div class="office"><button type="button" class="who" aria-label="Lou, Wed: Office">Lou</button></div></div><div class="home"><button type="button" class="who" aria-label="Noor, Wed: Home">Noor</button><button type="button" class="who" aria-label="Sam, Wed: Home">Sam</button></div><b>Wed</b></div><div data-day="Thu"><div class="place"><div class="office"><button type="button" class="who" aria-label="Sam, Thu: Office">Sam</button><button type="button" class="who" aria-label="Lou, Thu: Office">Lou</button></div></div><div class="home"><button type="button" class="who" aria-label="Noor, Thu: Home">Noor</button></div><b>Thu</b></div><div data-day="Fri"><div class="place"><div class="office"></div></div><div class="home"><button type="button" class="who" aria-label="Noor, Fri: Home">Noor</button><button type="button" class="who" aria-label="Sam, Fri: Home">Sam</button><button type="button" class="who" aria-label="Lou, Fri: Home">Lou</button></div><b>Fri</b></div></div><p class="keys"><span style="--k:#36c5f0">Office</span><span style="--k:#ecb22e">Home</span></p><p class="hint">Tap a name to switch between office and home.</p></div>
+</div>
+</section>
 
-  <hr>
+<section class="band product" id="distancebook" aria-labelledby="distancebook-title">
+<div class="wrap">
+<div class="text">
+<p class="kind">App for iPhone</p>
+<h2 id="distancebook-title">Distancebook</h2>
+<p class="claim">Claim your mileage without keeping track.</p>
+<p>Distancebook records your drives by itself and has your Dutch mileage allowance ready at the end of the month. It also keeps the log for a company car.</p>
+<dl class="price"><div><dt>recording your trips</dt><dd>Free</dd></div><div><dt>reports for a year, or €2.49 a month</dt><dd>€19.99</dd></div></dl>
+<div class="go"><a class="btn" href="https://distancebook.paauw.dev/en/">Go to Distancebook</a><a class="more" href="https://distancebook.paauw.dev/en/mileage-allowance-calculator.html">Calculate your allowance</a></div>
+<p class="status">Coming to the App Store</p>
+</div>
+<div class="drive"><svg viewBox="0 0 400 262" aria-hidden="true"><g fill="none" stroke-width="34" stroke-linecap="round"><path d="M80 281A150 150 0 1 1 320 281" stroke="#d5dbe6"/><path class="arc" pathLength="100" d="M80 281A150 150 0 1 1 320 281" stroke="#1f4fd8"/></g><g class="needle"><path d="M186 191L194 84Q200 74 206 84L214 191Z" fill="#171b24"/></g><circle cx="200" cy="191" r="27" fill="#171b24"/></svg><div class="trips"><ul><li><span>Commute</span><span>32.4 km</span></li><li><span>Business</span><span>18.7 km</span></li><li><span>Commute</span><span>32.4 km</span></li></ul><p aria-live="polite"><span>To claim</span><span data-claim>€20.88</span></p></div><p class="hint">Take a drive. The app records it for you.</p><div class="rides"><button type="button" data-km="324" data-kind="Commute">To work</button><button type="button" data-km="187" data-kind="Business">To a client</button><button type="button" data-km="31" data-kind="Private" data-private>To the shop</button></div></div>
+</div>
+</section>
 
-  <section id="pennant-for-filament">
-    <header>
-      <h2>Pennant for Filament</h2>
-      <p><strong>Seamless feature flag management integration</strong></p>
-    </header>
-    <article>
-      <p>A powerful package that seamlessly integrates <strong>Laravel Pennant feature flags</strong> into the Filament UI. Transform feature flag management from complex database operations into intuitive visual controls, all within Filament's user-friendly interface.</p>
-      <h3>Key Features</h3>
-      <table>
-        <thead>
-        <tr>
-          <th>Feature</th>
-          <th>Available</th>
-        </tr>
-        </thead>
-        <tbody>
-        <tr>
-          <td>Visual Flag Management</td>
-          <td>✅</td>
-        </tr>
-        <tr>
-          <td>Multi-User Support</td>
-          <td>✅</td>
-        </tr>
-        <tr>
-          <td>Rich Feature Flags</td>
-          <td>✅</td>
-        </tr>
-        <tr>
-          <td>Relation Manager</td>
-          <td>✅</td>
-        </tr>
-        <tr>
-          <td>Policy Integration</td>
-          <td>✅</td>
-        </tr>
-        <tr>
-          <td>Multi-Language Support</td>
-          <td>✅</td>
-        </tr>
-        </tbody>
-      </table>
-      <blockquote>
-        <p>"Transition users to new features effortlessly - activate the <em>New API</em> or <em>Site Redesign</em> flags with just a few clicks, eliminating the need for complex database operations."</p>
-      </blockquote>
-      <p><strong>Perfect for:</strong> SaaS applications, feature rollouts, A/B testing, user experience experiments, and any application requiring sophisticated feature flag management.</p>
-      <p>
-        <a href="https://filamentphp.com/plugins/maartenpaauw-pennant" target="_blank">
-          <em>View Plugin ↗</em>
-        </a>
-      </p>
-    </article>
-  </section>
+<section class="band product flip" id="wallscore" aria-labelledby="wallscore-title">
+<div class="wrap">
+<div class="text">
+<p class="kind">App for iPhone and iPad</p>
+<h2 id="wallscore-title">Wallscore</h2>
+<p class="claim">You play, the app counts.</p>
+<p>Wallscore keeps the score of the board game Azul. Tap where your tile lands, and everybody at the table sees the new score.</p>
+<dl class="price"><div><dt>on one device</dt><dd>Free</dd></div><div><dt>once, everybody on their own device</dt><dd>€3.99</dd></div></dl>
+<div class="go"><a class="btn" href="https://wallscore.paauw.dev/">Go to Wallscore</a><a class="more" href="https://wallscore.paauw.dev/scoring.html">How the scoring works</a></div>
+<p class="status">Coming to the App Store</p>
+</div>
+<div class="wall"><div class="tiles"><button type="button" aria-pressed="true" disabled aria-label="Blue, 1-1"><img src="assets/tile-blue.svg" alt="" width="80" height="80" loading="lazy"></button><button type="button" aria-pressed="true" disabled aria-label="Yellow, 1-2"><img src="assets/tile-yellow.svg" alt="" width="80" height="80" loading="lazy"></button><button type="button" aria-pressed="true" disabled aria-label="Red, 1-3"><img src="assets/tile-red.svg" alt="" width="80" height="80" loading="lazy"></button><button type="button" aria-pressed="true" disabled aria-label="Black, 1-4"><img src="assets/tile-black.svg" alt="" width="80" height="80" loading="lazy"></button><button type="button" aria-pressed="false" aria-label="Turquoise, 1-5"><img src="assets/tile-turquoise.svg" alt="" width="80" height="80" loading="lazy"></button><button type="button" aria-pressed="false" aria-label="Turquoise, 2-1"><img src="assets/tile-turquoise.svg" alt="" width="80" height="80" loading="lazy"></button><button type="button" aria-pressed="true" disabled aria-label="Blue, 2-2"><img src="assets/tile-blue.svg" alt="" width="80" height="80" loading="lazy"></button><button type="button" aria-pressed="true" disabled aria-label="Yellow, 2-3"><img src="assets/tile-yellow.svg" alt="" width="80" height="80" loading="lazy"></button><button type="button" aria-pressed="true" disabled aria-label="Red, 2-4"><img src="assets/tile-red.svg" alt="" width="80" height="80" loading="lazy"></button><button type="button" aria-pressed="false" aria-label="Black, 2-5"><img src="assets/tile-black.svg" alt="" width="80" height="80" loading="lazy"></button><button type="button" aria-pressed="false" aria-label="Black, 3-1"><img src="assets/tile-black.svg" alt="" width="80" height="80" loading="lazy"></button><button type="button" aria-pressed="true" disabled aria-label="Turquoise, 3-2"><img src="assets/tile-turquoise.svg" alt="" width="80" height="80" loading="lazy"></button><button type="button" aria-pressed="true" disabled aria-label="Blue, 3-3"><img src="assets/tile-blue.svg" alt="" width="80" height="80" loading="lazy"></button><button type="button" aria-pressed="false" aria-label="Yellow, 3-4"><img src="assets/tile-yellow.svg" alt="" width="80" height="80" loading="lazy"></button><button type="button" aria-pressed="false" aria-label="Red, 3-5"><img src="assets/tile-red.svg" alt="" width="80" height="80" loading="lazy"></button><button type="button" aria-pressed="false" aria-label="Red, 4-1"><img src="assets/tile-red.svg" alt="" width="80" height="80" loading="lazy"></button><button type="button" aria-pressed="false" aria-label="Black, 4-2"><img src="assets/tile-black.svg" alt="" width="80" height="80" loading="lazy"></button><button type="button" aria-pressed="true" disabled aria-label="Turquoise, 4-3"><img src="assets/tile-turquoise.svg" alt="" width="80" height="80" loading="lazy"></button><button type="button" aria-pressed="false" aria-label="Blue, 4-4"><img src="assets/tile-blue.svg" alt="" width="80" height="80" loading="lazy"></button><button type="button" aria-pressed="false" aria-label="Yellow, 4-5"><img src="assets/tile-yellow.svg" alt="" width="80" height="80" loading="lazy"></button><button type="button" aria-pressed="false" aria-label="Yellow, 5-1"><img src="assets/tile-yellow.svg" alt="" width="80" height="80" loading="lazy"></button><button type="button" aria-pressed="false" aria-label="Red, 5-2"><img src="assets/tile-red.svg" alt="" width="80" height="80" loading="lazy"></button><button type="button" aria-pressed="false" aria-label="Black, 5-3"><img src="assets/tile-black.svg" alt="" width="80" height="80" loading="lazy"></button><button type="button" aria-pressed="false" aria-label="Turquoise, 5-4"><img src="assets/tile-turquoise.svg" alt="" width="80" height="80" loading="lazy"></button><button type="button" aria-pressed="false" aria-label="Blue, 5-5"><img src="assets/tile-blue.svg" alt="" width="80" height="80" loading="lazy"></button></div><p class="score"><span>Tap a tile to place it</span><output aria-label="Score">31</output></p></div>
+</div>
+</section>
 
-  <hr>
+<section class="band product" id="model-states-for-filament" aria-labelledby="model-states-for-filament-title">
+<div class="wrap">
+<div class="text">
+<p class="kind">Plugin for Filament</p>
+<h2 id="model-states-for-filament-title">Model States for Filament</h2>
+<p class="claim">Move a record to its next state, right in Filament.</p>
+<p>List, filter and group records by state, and let your team make only the transitions that are allowed. Built on Spatie Laravel Model States.</p>
+<dl class="price"><div><dt>one project, a year of updates</dt><dd>€29</dd></div><div><dt>unlimited projects, a year of updates</dt><dd>€59</dd></div></dl>
+<div class="go"><a class="btn" href="model-states-for-filament.html">View Model States</a><a class="more" href="https://checkout.anystack.sh/model-states-for-filament">Buy a license</a></div>
 
-  <section id="hybride-place">
-    <header>
-      <h2>Hybride.place</h2>
-      <p><strong>Intelligent office visit management</strong></p>
-    </header>
-    <article>
-      <p>A sophisticated Slack application designed to <strong>effortlessly boost team collaboration and productivity</strong> in hybrid work environments. Transform how your team coordinates office visits and remote work schedules.</p>
-      <h3>Core Capabilities</h3>
-      <table>
-        <thead>
-        <tr>
-          <th>Capability</th>
-          <th>Available</th>
-        </tr>
-        </thead>
-        <tbody>
-        <tr>
-          <td>Team Visibility</td>
-          <td>✅</td>
-        </tr>
-        <tr>
-          <td>Smart Planning</td>
-          <td>✅</td>
-        </tr>
-        <tr>
-          <td>Automated Reminders</td>
-          <td>✅</td>
-        </tr>
-        <tr>
-          <td>Seamless Integration</td>
-          <td>✅</td>
-        </tr>
-        </tbody>
-      </table>
-      <blockquote>
-        <p>"Never wonder where your teammates are again - see at a glance who's working from <em>home</em>, who's in the <em>office</em>, and effortlessly coordinate in-person collaboration days."</p>
-      </blockquote>
-      <p><strong>Ideal for:</strong> Hybrid teams, remote-first companies, flexible work arrangements, and organizations optimizing office space utilization.</p>
-      <p><a href="https://hybride.place">
-        <em>Visit Website ↗</em>
-      </a></p>
-    </article>
-  </section>
+</div>
+<div class="states"><div class="flow" role="group" aria-label="Change the state of an example order"><button type="button" aria-pressed="false" aria-disabled="true">New</button><button type="button" aria-pressed="true" aria-disabled="false">Processing</button><button type="button" aria-pressed="false" aria-disabled="false">Shipped</button><button type="button" aria-pressed="false" aria-disabled="true">Delivered</button></div><div class="order"><p><b>Order 1042</b><b data-state aria-live="polite">Processing</b></p><p>Only the next state can be picked.</p></div></div>
+</div>
+</section>
 
-  <hr>
+<section class="band product flip" id="pennant-for-filament" aria-labelledby="pennant-for-filament-title">
+<div class="wrap">
+<div class="text">
+<p class="kind">Plugin for Filament</p>
+<h2 id="pennant-for-filament-title">Pennant for Filament</h2>
+<p class="claim">Switch features on and off, right in Filament.</p>
+<p>Manage your Laravel Pennant feature flags for users, teams or any other model. No database queries needed.</p>
+<dl class="price"><div><dt>one project, a year of updates</dt><dd>€29</dd></div><div><dt>unlimited projects, a year of updates</dt><dd>€59</dd></div></dl>
+<div class="go"><a class="btn" href="pennant-for-filament.html">View Pennant</a><a class="more" href="https://checkout.anystack.sh/pennant-for-filament">Buy a license</a></div>
 
-  <section id="contact">
-    <header>
-      <h2>Get in Touch</h2>
-    </header>
-    <p>Have questions about our plugins or applications? Need custom development solutions? We'd love to hear from you.</p>
-    <p>Whether you're looking to implement state management in your Filament application or need help coordinating your hybrid team's office visits, we're here to help.</p>
-    <p>
-      <a href="mailto:maarten@paauw.dev"><em>Contact Us ↗</em></a>
-    </p>
-  </section>
+</div>
+<div class="flags" role="group" aria-label="Example feature flags"><label style="--f:#ffd84a"><span class="pole"><i></i></span><input type="checkbox" id="flag-0" checked>New API</label><label style="--f:#3cbf9f"><span class="pole"><i></i></span><input type="checkbox" id="flag-1">Site redesign</label><label style="--f:#ffa53d"><span class="pole"><i></i></span><input type="checkbox" id="flag-2" checked>Teams</label><label style="--f:#9fc4ff"><span class="pole"><i></i></span><input type="checkbox" id="flag-3">Dark mode</label></div>
+</div>
+</section>
 
-  <hr>
-
-  <section id="about">
-    <header>
-      <h2>About</h2>
-    </header>
-    <p>At <strong>Paauw.dev</strong>, we specialize in creating professional-grade development tools that solve real-world problems. Our focus is on building reliable, scalable solutions that integrate seamlessly with existing workflows.</p>
-    <p>We understand the challenges faced by modern development teams and hybrid workforces. That's why our products are designed with <strong>user experience</strong>, <strong>reliability</strong>, and <strong>seamless integration</strong> as core principles.</p>
-  </section>
+<section class="band about" id="contact" aria-labelledby="about-title">
+<div class="wrap">
+<div class="text"><h2 id="about-title">Paauw is old Dutch for peacock</h2><p>I am Maarten Paauw, and Paauw.dev is my company in the Netherlands. I design, build and support everything on this page myself.</p><p>Questions about a product? Your email goes straight to the person who made it.</p><h3>Looking for custom software?</h3><p>I also build software for clients. Tell me what you need, and I will tell you if I can make it.</p><div class="go"><a class="btn" href="mailto:maarten@paauw.dev">Email maarten@paauw.dev</a></div></div>
+<svg class="plume" viewBox="0 0 420 440" aria-hidden="true"><g transform="translate(210 500)"><g transform="rotate(-28) scale(.66)" style="--a:#06504d;--b:#06403f;--l:#0c8377"><use href="#back"/></g><g transform="rotate(28) scale(.66)" style="--a:#06504d;--b:#06403f;--l:#0c8377"><use href="#back"/></g><g transform="scale(.76)" style="--a:#3cbf9f;--b:#1ba58a;--l:#0c8377"><use href="#front"/></g></g></svg>
+</div>
+</section>
 </main>
-
-<footer>
-  <hr>
-  <p><small>&copy; 2025 Paauw.dev — Professional Development Solutions | <a href="mailto:maarten@paauw.dev">Contact</a></small></p>
+<footer class="band">
+<div class="wrap">
+<div><a class="logo" href="./"><svg viewBox="0 -2 100 104" aria-hidden="true"><path d="M50 0C82 18 94 40 94 58a44 42 0 0 1-88 0C6 40 18 18 50 0Z" fill="#0c8377"/><ellipse cx="50" cy="59" rx="31" ry="30" fill="#f6b73c"/><ellipse cx="50" cy="62" rx="21" ry="21" fill="#2340c8"/><path d="M50 52c6-8 15-3 12 6-2 7-8 11-12 14-4-3-10-7-12-14-3-9 6-14 12-6Z" fill="#06302f"/></svg>Paauw.dev</a><p>Software by Maarten Paauw</p></div>
+<nav aria-label="Products"><ul><li><a href="https://localpart.email/">Localpart</a></li><li><a href="https://hybride.place/">Hybride.place</a></li><li><a href="https://distancebook.paauw.dev/en/">Distancebook</a></li><li><a href="https://wallscore.paauw.dev/">Wallscore</a></li><li><a href="model-states-for-filament.html">Model States for Filament</a></li><li><a href="pennant-for-filament.html">Pennant for Filament</a></li></ul></nav>
+<nav aria-label="More"><ul><li><a href="mailto:maarten@paauw.dev">maarten@paauw.dev</a></li><li><a href="https://github.com/maartenpaauw">GitHub</a></li><li><a href="nl/" hreflang="nl" lang="nl">Nederlands</a></li></ul></nav>
+<small>© 2027 Maarten Paauw, Paauw.dev</small>
+</div>
 </footer>
+<script src="assets/site.js" defer></script>
 </body>
 </html>
