@@ -23,9 +23,11 @@
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ffc4d3">
-<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
-<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="assets/icon.svg" sizes="any" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
 <link rel="preload" href="assets/caprasimo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
@@ -244,8 +246,8 @@
 <body>
 <a class="skip" href="#main">Skip to the content</a>
 <header class="wrap top">
-<a class="logo" href="./" aria-label="Paauw.dev, home"><svg viewBox="0 -2 100 104" aria-hidden="true"><path d="M50 0C82 18 94 40 94 58a44 42 0 0 1-88 0C6 40 18 18 50 0Z" fill="#0c8377"/><ellipse cx="50" cy="59" rx="31" ry="30" fill="#f6b73c"/><ellipse cx="50" cy="62" rx="21" ry="21" fill="#2340c8"/><path d="M50 52c6-8 15-3 12 6-2 7-8 11-12 14-4-3-10-7-12-14-3-9 6-14 12-6Z" fill="#06302f"/></svg>Paauw.dev</a>
-<nav aria-label="Main"><ul><li><a href="#projects">Products</a></li><li><a href="#contact">Contact</a></li><li><a href="nl/" hreflang="nl" lang="nl" aria-label="Nederlands">NL</a></li></ul></nav>
+<a class="logo" href="./" aria-label="Paauw.dev, home"><svg viewBox="-2 -2 104 104" aria-hidden="true"><path d="M50 0C82 18 94 40 94 58a44 42 0 0 1-88 0C6 40 18 18 50 0Z" fill="#0c8377"/><ellipse cx="50" cy="59" rx="31" ry="30" fill="#f6b73c"/><ellipse cx="50" cy="62" rx="21" ry="21" fill="#2340c8"/><path d="M50 52c6-8 15-3 12 6-2 7-8 11-12 14-4-3-10-7-12-14-3-9 6-14 12-6Z" fill="#06302f"/></svg>Paauw.dev</a>
+<nav aria-label="Main"><ul><li><a href="#projects">Products</a></li><li><a href="#contact">Contact</a></li><li><a href="nl/" hreflang="nl" lang="nl" aria-label="NL, Nederlands">NL</a></li></ul></nav>
 </header>
 <main id="main">
 <section class="hero">
@@ -275,23 +277,21 @@
 <section class="band product" id="localpart" aria-labelledby="localpart-title">
 <div class="wrap">
 <div class="text">
-<p class="kind">Safari extension for iPhone, iPad and Mac</p>
-<h2 id="localpart-title">Localpart</h2>
+<h2 id="localpart-title"><span class="kind">Safari extension for iPhone, iPad and Mac</span> Localpart</h2>
 <p class="claim">Find out who sold your email address.</p>
 <p>Localpart gives every website its own email address and fills it in for you in Safari. When spam arrives, the address tells you which company leaked it.</p>
 <dl class="price"><div><dt>once, for iPhone, iPad and Mac</dt><dd>€4.99</dd></div></dl>
 <div class="go"><a class="btn" href="https://localpart.email/">Go to Localpart</a><a class="more" href="https://localpart.email/email-alias-strategies.html">How the addresses work</a></div>
 
 </div>
-<div class="lp"><div class="phone"><p class="url" data-url>shoeshop.com</p><div class="form"><b class="title">Create your account</b><span>Email</span><p class="field on"><span data-field></span><i></i></p><button type="button" class="suggest" aria-label="Tap the address to fill it in"><b><mark data-site>shoeshop</mark>@you.com</b><span>On your own domain</span></button><span>Password</span><p class="field"></p></div></div><p class="mail"><b>You won a cruise!!!</b><span>To: <mark data-site>shoeshop</mark>@you.com</span></p><div class="sites" role="group" aria-label="Try another site"><button type="button" aria-pressed="true">shoeshop</button><button type="button" aria-pressed="false">bookstore</button><button type="button" aria-pressed="false">citygym</button></div></div>
+<div class="lp"><div class="phone"><p class="url" data-url>shoeshop.com</p><div class="form"><b class="title">Create your account</b><span>Email</span><p class="field on"><span data-field></span><i></i></p><button type="button" class="suggest"><b><mark data-site>shoeshop</mark>@you.com</b><span>On your own domain</span></button><span>Password</span><p class="field"></p></div></div><p class="mail"><b>You won a cruise!!!</b><span>To: <mark data-site>shoeshop</mark>@you.com</span></p><div class="sites" role="group" aria-label="Try another site"><button type="button" aria-pressed="true">shoeshop</button><button type="button" aria-pressed="false">bookstore</button><button type="button" aria-pressed="false">citygym</button></div></div>
 </div>
 </section>
 
 <section class="band product flip" id="hybride-place" aria-labelledby="hybride-place-title">
 <div class="wrap">
 <div class="text">
-<p class="kind">App for Slack</p>
-<h2 id="hybride-place-title">Hybride.place</h2>
+<h2 id="hybride-place-title"><span class="kind">App for Slack</span> Hybride.place</h2>
 <p class="claim">See who is at the office, and who works from home.</p>
 <p>Everyone picks home or office for the week, without leaving Slack. A weekly reminder makes sure the plan gets filled in.</p>
 <dl class="price"><div><dt>Basic, per active employee a month</dt><dd>€0.50</dd></div><div><dt>Advanced, with multiple offices</dt><dd>€2.00</dd></div></dl>
@@ -305,8 +305,7 @@
 <section class="band product" id="distancebook" aria-labelledby="distancebook-title">
 <div class="wrap">
 <div class="text">
-<p class="kind">App for iPhone</p>
-<h2 id="distancebook-title">Distancebook</h2>
+<h2 id="distancebook-title"><span class="kind">App for iPhone</span> Distancebook</h2>
 <p class="claim">Claim your mileage without keeping track.</p>
 <p>Distancebook records your drives by itself and has your Dutch mileage allowance ready at the end of the month. It also keeps the log for a company car.</p>
 <dl class="price"><div><dt>recording your trips</dt><dd>Free</dd></div><div><dt>reports for a year, or €2.49 a month</dt><dd>€19.99</dd></div></dl>
@@ -320,8 +319,7 @@
 <section class="band product flip" id="wallscore" aria-labelledby="wallscore-title">
 <div class="wrap">
 <div class="text">
-<p class="kind">App for iPhone and iPad</p>
-<h2 id="wallscore-title">Wallscore</h2>
+<h2 id="wallscore-title"><span class="kind">App for iPhone and iPad</span> Wallscore</h2>
 <p class="claim">You play, the app counts.</p>
 <p>Wallscore keeps the score of the board game Azul. Tap where your tile lands, and everybody at the table sees the new score.</p>
 <dl class="price"><div><dt>on one device</dt><dd>Free</dd></div><div><dt>once, everybody on their own device</dt><dd>€3.99</dd></div></dl>
@@ -335,8 +333,7 @@
 <section class="band product" id="model-states-for-filament" aria-labelledby="model-states-for-filament-title">
 <div class="wrap">
 <div class="text">
-<p class="kind">Plugin for Filament</p>
-<h2 id="model-states-for-filament-title">Model States for Filament</h2>
+<h2 id="model-states-for-filament-title"><span class="kind">Plugin for Filament</span> Model States for Filament</h2>
 <p class="claim">Move a record to its next state, right in Filament.</p>
 <p>List, filter and group records by state, and let your team make only the transitions that are allowed. Built on Spatie Laravel Model States.</p>
 <dl class="price"><div><dt>one project, a year of updates</dt><dd>€29</dd></div><div><dt>unlimited projects, a year of updates</dt><dd>€59</dd></div></dl>
@@ -350,8 +347,7 @@
 <section class="band product flip" id="pennant-for-filament" aria-labelledby="pennant-for-filament-title">
 <div class="wrap">
 <div class="text">
-<p class="kind">Plugin for Filament</p>
-<h2 id="pennant-for-filament-title">Pennant for Filament</h2>
+<h2 id="pennant-for-filament-title"><span class="kind">Plugin for Filament</span> Pennant for Filament</h2>
 <p class="claim">Switch features on and off, right in Filament.</p>
 <p>Manage your Laravel Pennant feature flags for users, teams or any other model. No database queries needed.</p>
 <dl class="price"><div><dt>one project, a year of updates</dt><dd>€29</dd></div><div><dt>unlimited projects, a year of updates</dt><dd>€59</dd></div></dl>
@@ -371,7 +367,7 @@
 </main>
 <footer class="band">
 <div class="wrap">
-<div><a class="logo" href="./"><svg viewBox="0 -2 100 104" aria-hidden="true"><path d="M50 0C82 18 94 40 94 58a44 42 0 0 1-88 0C6 40 18 18 50 0Z" fill="#0c8377"/><ellipse cx="50" cy="59" rx="31" ry="30" fill="#f6b73c"/><ellipse cx="50" cy="62" rx="21" ry="21" fill="#2340c8"/><path d="M50 52c6-8 15-3 12 6-2 7-8 11-12 14-4-3-10-7-12-14-3-9 6-14 12-6Z" fill="#06302f"/></svg>Paauw.dev</a><p>Software by Maarten Paauw</p></div>
+<div><a class="logo" href="./"><svg viewBox="-2 -2 104 104" aria-hidden="true"><path d="M50 0C82 18 94 40 94 58a44 42 0 0 1-88 0C6 40 18 18 50 0Z" fill="#0c8377"/><ellipse cx="50" cy="59" rx="31" ry="30" fill="#f6b73c"/><ellipse cx="50" cy="62" rx="21" ry="21" fill="#2340c8"/><path d="M50 52c6-8 15-3 12 6-2 7-8 11-12 14-4-3-10-7-12-14-3-9 6-14 12-6Z" fill="#06302f"/></svg>Paauw.dev</a><p>Software by Maarten Paauw</p></div>
 <nav aria-label="Products"><ul><li><a href="https://localpart.email/">Localpart</a></li><li><a href="https://hybride.place/">Hybride.place</a></li><li><a href="https://distancebook.paauw.dev/en/">Distancebook</a></li><li><a href="https://wallscore.paauw.dev/">Wallscore</a></li><li><a href="model-states-for-filament.html">Model States for Filament</a></li><li><a href="pennant-for-filament.html">Pennant for Filament</a></li></ul></nav>
 <nav aria-label="More"><ul><li><a href="mailto:maarten@paauw.dev">maarten@paauw.dev</a></li><li><a href="https://github.com/maartenpaauw">GitHub</a></li><li><a href="nl/" hreflang="nl" lang="nl">Nederlands</a></li></ul></nav>
 <small>© 2027 Maarten Paauw, Paauw.dev. <span>Kleyn Proffijtlaan 28, 2343 KB Oegstgeest, the Netherlands.</span> <span>KvK 95949429.</span> <span>VAT exempt (KOR).</span></small>

@@ -23,9 +23,11 @@
 <meta property="og:locale" content="nl_NL">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ffc4d3">
-<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
-<link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="icon" href="../assets/icon.svg" sizes="any" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
 <link rel="preload" href="../assets/caprasimo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
@@ -244,8 +246,8 @@
 <body>
 <a class="skip" href="#main">Naar de inhoud</a>
 <header class="wrap top">
-<a class="logo" href="./" aria-label="Paauw.dev, home"><svg viewBox="0 -2 100 104" aria-hidden="true"><path d="M50 0C82 18 94 40 94 58a44 42 0 0 1-88 0C6 40 18 18 50 0Z" fill="#0c8377"/><ellipse cx="50" cy="59" rx="31" ry="30" fill="#f6b73c"/><ellipse cx="50" cy="62" rx="21" ry="21" fill="#2340c8"/><path d="M50 52c6-8 15-3 12 6-2 7-8 11-12 14-4-3-10-7-12-14-3-9 6-14 12-6Z" fill="#06302f"/></svg>Paauw.dev</a>
-<nav aria-label="Hoofdmenu"><ul><li><a href="#projects">Producten</a></li><li><a href="#contact">Contact</a></li><li><a href="../" hreflang="en" lang="en" aria-label="English">EN</a></li></ul></nav>
+<a class="logo" href="./" aria-label="Paauw.dev, home"><svg viewBox="-2 -2 104 104" aria-hidden="true"><path d="M50 0C82 18 94 40 94 58a44 42 0 0 1-88 0C6 40 18 18 50 0Z" fill="#0c8377"/><ellipse cx="50" cy="59" rx="31" ry="30" fill="#f6b73c"/><ellipse cx="50" cy="62" rx="21" ry="21" fill="#2340c8"/><path d="M50 52c6-8 15-3 12 6-2 7-8 11-12 14-4-3-10-7-12-14-3-9 6-14 12-6Z" fill="#06302f"/></svg>Paauw.dev</a>
+<nav aria-label="Hoofdmenu"><ul><li><a href="#projects">Producten</a></li><li><a href="#contact">Contact</a></li><li><a href="../" hreflang="en" lang="en" aria-label="EN, English">EN</a></li></ul></nav>
 </header>
 <main id="main">
 <section class="hero">
@@ -275,23 +277,21 @@
 <section class="band product" id="localpart" aria-labelledby="localpart-title">
 <div class="wrap">
 <div class="text">
-<p class="kind">Safari-extensie voor iPhone, iPad en Mac</p>
-<h2 id="localpart-title">Localpart</h2>
+<h2 id="localpart-title"><span class="kind">Safari-extensie voor iPhone, iPad en Mac</span> Localpart</h2>
 <p class="claim">Ontdek wie jouw <span class="nb">e-mailadres</span> heeft verkocht.</p>
 <p>Localpart geeft elke website een eigen <span class="nb">e-mailadres</span> en vult het voor je in in Safari. Komt er spam binnen, dan zie je aan het adres welk bedrijf het heeft gelekt.</p>
 <dl class="price"><div><dt>eenmalig, voor iPhone, iPad en Mac</dt><dd>€ 4,99</dd></div></dl>
 <div class="go"><a class="btn" href="https://localpart.email/">Naar Localpart</a><a class="more" href="https://localpart.email/email-alias-strategies.html">Zo werken de adressen</a></div>
 
 </div>
-<div class="lp"><div class="phone"><p class="url" data-url>shoeshop.com</p><div class="form"><b class="title">Maak je account aan</b><span>E-mail</span><p class="field on"><span data-field></span><i></i></p><button type="button" class="suggest" aria-label="Tik op het adres om het in te vullen"><b><mark data-site>shoeshop</mark>@you.com</b><span>Op je eigen domein</span></button><span>Wachtwoord</span><p class="field"></p></div></div><p class="mail"><b>Je wint een cruise!!!</b><span>Aan: <mark data-site>shoeshop</mark>@you.com</span></p><div class="sites" role="group" aria-label="Probeer een andere site"><button type="button" aria-pressed="true">shoeshop</button><button type="button" aria-pressed="false">bookstore</button><button type="button" aria-pressed="false">citygym</button></div></div>
+<div class="lp"><div class="phone"><p class="url" data-url>shoeshop.com</p><div class="form"><b class="title">Maak je account aan</b><span>E-mail</span><p class="field on"><span data-field></span><i></i></p><button type="button" class="suggest"><b><mark data-site>shoeshop</mark>@you.com</b><span>Op je eigen domein</span></button><span>Wachtwoord</span><p class="field"></p></div></div><p class="mail"><b>Je wint een cruise!!!</b><span>Aan: <mark data-site>shoeshop</mark>@you.com</span></p><div class="sites" role="group" aria-label="Probeer een andere site"><button type="button" aria-pressed="true">shoeshop</button><button type="button" aria-pressed="false">bookstore</button><button type="button" aria-pressed="false">citygym</button></div></div>
 </div>
 </section>
 
 <section class="band product flip" id="hybride-place" aria-labelledby="hybride-place-title">
 <div class="wrap">
 <div class="text">
-<p class="kind">App voor Slack</p>
-<h2 id="hybride-place-title">Hybride.place</h2>
+<h2 id="hybride-place-title"><span class="kind">App voor Slack</span> Hybride.place</h2>
 <p class="claim">Zie wie er op kantoor is en wie er thuiswerkt.</p>
 <p>Iedereen kiest thuis of kantoor voor de komende week, zonder Slack te verlaten. Een wekelijkse herinnering zorgt dat de planning wordt ingevuld.</p>
 <dl class="price"><div><dt>Basic, per actieve medewerker per maand</dt><dd>€ 0,50</dd></div><div><dt>Advanced, met meerdere kantoren</dt><dd>€ 2,00</dd></div></dl>
@@ -305,8 +305,7 @@
 <section class="band product" id="distancebook" aria-labelledby="distancebook-title">
 <div class="wrap">
 <div class="text">
-<p class="kind">App voor iPhone</p>
-<h2 id="distancebook-title">Distancebook</h2>
+<h2 id="distancebook-title"><span class="kind">App voor iPhone</span> Distancebook</h2>
 <p class="claim">Kilometers declareren zonder bijhouden.</p>
 <p>Distancebook legt je ritten vanzelf vast en heeft aan het eind van de maand je kilometervergoeding klaar. Ook voor de rittenregistratie van een auto van de zaak.</p>
 <dl class="price"><div><dt>ritten vastleggen</dt><dd>Gratis</dd></div><div><dt>rapporten per jaar, of € 2,49 per maand</dt><dd>€ 19,99</dd></div></dl>
@@ -320,8 +319,7 @@
 <section class="band product flip" id="wallscore" aria-labelledby="wallscore-title">
 <div class="wrap">
 <div class="text">
-<p class="kind">App voor iPhone en iPad</p>
-<h2 id="wallscore-title">Wallscore</h2>
+<h2 id="wallscore-title"><span class="kind">App voor iPhone en iPad</span> Wallscore</h2>
 <p class="claim">Jij speelt, de app telt.</p>
 <p>Wallscore houdt de score bij van het bordspel Azul. Tik waar je tegel ligt en iedereen aan tafel ziet de nieuwe stand.</p>
 <dl class="price"><div><dt>op één apparaat</dt><dd>Gratis</dd></div><div><dt>eenmalig, iedereen op een eigen apparaat</dt><dd>€ 3,99</dd></div></dl>
@@ -335,8 +333,7 @@
 <section class="band product" id="model-states-for-filament" aria-labelledby="model-states-for-filament-title">
 <div class="wrap">
 <div class="text">
-<p class="kind">Plugin voor Filament</p>
-<h2 id="model-states-for-filament-title">Model States for Filament</h2>
+<h2 id="model-states-for-filament-title"><span class="kind">Plugin voor Filament</span> Model States for Filament</h2>
 <p class="claim">Zet een record in de volgende status, gewoon in Filament.</p>
 <p>Toon, filter en groepeer records op status, en laat je team alleen de overgangen maken die mogen. Gebouwd op Spatie Laravel Model States.</p>
 <dl class="price"><div><dt>één project, een jaar updates</dt><dd>€ 29</dd></div><div><dt>onbeperkt projecten, een jaar updates</dt><dd>€ 59</dd></div></dl>
@@ -350,8 +347,7 @@
 <section class="band product flip" id="pennant-for-filament" aria-labelledby="pennant-for-filament-title">
 <div class="wrap">
 <div class="text">
-<p class="kind">Plugin voor Filament</p>
-<h2 id="pennant-for-filament-title">Pennant for Filament</h2>
+<h2 id="pennant-for-filament-title"><span class="kind">Plugin voor Filament</span> Pennant for Filament</h2>
 <p class="claim">Zet functies aan en uit, gewoon in Filament.</p>
 <p>Beheer je feature flags van Laravel Pennant voor gebruikers, teams of elk ander model. Zonder databasequery’s.</p>
 <dl class="price"><div><dt>één project, een jaar updates</dt><dd>€ 29</dd></div><div><dt>onbeperkt projecten, een jaar updates</dt><dd>€ 59</dd></div></dl>
@@ -371,7 +367,7 @@
 </main>
 <footer class="band">
 <div class="wrap">
-<div><a class="logo" href="./"><svg viewBox="0 -2 100 104" aria-hidden="true"><path d="M50 0C82 18 94 40 94 58a44 42 0 0 1-88 0C6 40 18 18 50 0Z" fill="#0c8377"/><ellipse cx="50" cy="59" rx="31" ry="30" fill="#f6b73c"/><ellipse cx="50" cy="62" rx="21" ry="21" fill="#2340c8"/><path d="M50 52c6-8 15-3 12 6-2 7-8 11-12 14-4-3-10-7-12-14-3-9 6-14 12-6Z" fill="#06302f"/></svg>Paauw.dev</a><p>Software van Maarten Paauw</p></div>
+<div><a class="logo" href="./"><svg viewBox="-2 -2 104 104" aria-hidden="true"><path d="M50 0C82 18 94 40 94 58a44 42 0 0 1-88 0C6 40 18 18 50 0Z" fill="#0c8377"/><ellipse cx="50" cy="59" rx="31" ry="30" fill="#f6b73c"/><ellipse cx="50" cy="62" rx="21" ry="21" fill="#2340c8"/><path d="M50 52c6-8 15-3 12 6-2 7-8 11-12 14-4-3-10-7-12-14-3-9 6-14 12-6Z" fill="#06302f"/></svg>Paauw.dev</a><p>Software van Maarten Paauw</p></div>
 <nav aria-label="Producten"><ul><li><a href="https://localpart.email/">Localpart</a></li><li><a href="https://hybride.place/">Hybride.place</a></li><li><a href="https://distancebook.paauw.dev/">Distancebook</a></li><li><a href="https://wallscore.paauw.dev/nl/">Wallscore</a></li><li><a href="../model-states-for-filament.html">Model States for Filament (Engels)</a></li><li><a href="../pennant-for-filament.html">Pennant for Filament (Engels)</a></li></ul></nav>
 <nav aria-label="Meer"><ul><li><a href="mailto:maarten@paauw.dev">maarten@paauw.dev</a></li><li><a href="https://github.com/maartenpaauw">GitHub</a></li><li><a href="../" hreflang="en" lang="en">English</a></li></ul></nav>
 <small>© 2027 Maarten Paauw, Paauw.dev. <span>Kleyn Proffijtlaan 28, 2343 KB Oegstgeest.</span> <span>KvK 95949429.</span> <span>Vrijgesteld van btw (KOR).</span></small>

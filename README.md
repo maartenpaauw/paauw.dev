@@ -9,6 +9,7 @@ Plain HTML, one stylesheet and one small script. There is no build step and noth
 | `404.html` | The page for unknown addresses |
 | `assets/style.css` | The look |
 | `assets/site.js` | The drawings you can play with |
+| `favicon.ico`, `assets/icon.svg`, `assets/*-icon.png`, `assets/favicon-192.png`, `assets/icon-512.png` | The icon, for browsers, phones and Google |
 | `assets/og-*.png` | The pictures for shared links |
 | `sitemap.xml`, `robots.txt`, `llms.txt` | For search engines and AI assistants |
 
