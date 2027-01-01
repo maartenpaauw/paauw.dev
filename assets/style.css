@@ -4,6 +4,7 @@
 :root {
   color-scheme: light;
   --pink: #ffc4d3;
+  --page: var(--pink);
   --ink: #06302f;
   --deep: #06403f;
   --teal: #0c8377;
@@ -15,8 +16,8 @@
 
 *, *::before, *::after { box-sizing: border-box; min-width: 0; }
 .nb { white-space: nowrap; }
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; background: var(--deep); }
-body { margin: 0; background: var(--pink); color: var(--ink); font: 400 1.0625rem/1.55 "Instrument Sans", system-ui, sans-serif; overflow-x: clip; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; background: var(--page); }
+body { margin: 0; background: var(--page); color: var(--ink); font: 400 1.0625rem/1.55 "Instrument Sans", system-ui, sans-serif; overflow-x: clip; }
 h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; }
 ul, ol { padding: 0; list-style: none; }
 h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.04; text-wrap: balance; }
@@ -39,6 +40,11 @@ button, input { font: inherit; color: inherit; }
 .top ul { display: flex; gap: clamp(0.9rem, 3vw, 2rem); }
 .top li a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; text-decoration: none; }
 .top li a:hover { text-decoration: underline; }
+
+/* Safari 26 and later color the browser bars with the background of the page. Other browsers use theme-color in the head.
+   Both are the color at the top of the page. */
+.orange-page { --page: #ffa53d; }
+.red-page { --page: #b91f3f; }
 
 /* The fan */
 .hero { position: relative; overflow: clip; }
