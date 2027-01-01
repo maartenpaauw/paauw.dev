@@ -30,7 +30,7 @@ a { color: inherit; text-underline-offset: 0.2em; }
 button, input { font: inherit; color: inherit; }
 :focus-visible { outline: 3px solid currentColor; outline-offset: 3px; border-radius: 6px; }
 
-.wrap { width: min(100% - 2.5rem, 74rem); margin-inline: auto; }
+.wrap { width: min(100% - 2 * max(1.25rem, env(safe-area-inset-left), env(safe-area-inset-right)), 74rem); margin-inline: auto; }
 .skip { position: absolute; left: 1rem; top: -5rem; z-index: 9; padding: 0.7rem 1rem; background: #fff; color: var(--ink); }
 .skip:focus { top: 1rem; }
 
@@ -175,7 +175,13 @@ button, input { font: inherit; color: inherit; }
 .about .text p { font-size: 1.15rem; }
 .about h3 { padding-top: 1rem; font-size: clamp(1.6rem, 2.6vw, 2.1rem); }
 .about .plume { overflow: visible; justify-self: center; width: min(100%, 420px); margin-bottom: calc(-1 * clamp(3.5rem, 8vw, 7rem)); }
-footer.band { --c: var(--deep); color: #fff; padding-block: 3rem 2.5rem; }
+footer.band { --c: var(--deep); color: #fff; padding-block: 3rem calc(2.5rem + env(safe-area-inset-bottom)); }
+/* Safari on iPhone and iPad colors the area below the page with the background of the page, or with a fixed element at the edge.
+   site.js shows this strip while the footer is on screen, so that area gets the color of the footer. */
+.under { display: none; }
+@supports (-webkit-touch-callout: none) {
+  .under.on { display: block; position: fixed; inset: calc(100% - 4px) 0 -60vh; background: var(--deep); pointer-events: none; }
+}
 footer .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 2rem 4rem; }
 footer li a { display: inline-flex; align-items: center; min-height: 40px; }
 footer .logo { margin-bottom: 0.8rem; }
